@@ -15,7 +15,6 @@ public class arm_controller_scr : MonoBehaviour
     {
  Vector3 mousePos = Camera.main.ScreenToWorldPoint(Mouse.current.position.value);
             Vector2 direction = (mousePos - transform.position).normalized;
-            
 
             //  Debug.Log(mousePos);
                if(mousePos.y <= 3.75){
