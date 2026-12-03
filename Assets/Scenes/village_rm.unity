@@ -209,6 +209,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 71eaaaf89da0dbc4ba9132ad1321d913, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript1
+--- !u!114 &208678772
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 208678760}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71eaaaf89da0dbc4ba9132ad1321d913, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::movement_script
 --- !u!1 &268443898
 GameObject:
   m_ObjectHideFlags: 0
@@ -742,7 +754,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8877542068309545914, guid: f8cd139187b4f3e459207ae0e4dafbf8, type: 3}
       propertyPath: m_GravityScale
-      value: 5
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -751,6 +763,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2968116250901762987, guid: f8cd139187b4f3e459207ae0e4dafbf8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 208678766}
+    - targetCorrespondingSourceObject: {fileID: 2968116250901762987, guid: f8cd139187b4f3e459207ae0e4dafbf8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 208678772}
   m_SourcePrefab: {fileID: 100100000, guid: f8cd139187b4f3e459207ae0e4dafbf8, type: 3}
 --- !u!1 &1017261445
 GameObject:

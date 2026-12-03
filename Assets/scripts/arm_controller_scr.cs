@@ -13,6 +13,7 @@ public class arm_controller_scr : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+
  Vector3 mousePos = Camera.main.ScreenToWorldPoint(Mouse.current.position.value);
             Vector2 direction = (mousePos - transform.position).normalized;
 
