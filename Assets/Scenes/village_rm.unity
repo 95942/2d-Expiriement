@@ -197,19 +197,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 2968116250901762987, guid: f8cd139187b4f3e459207ae0e4dafbf8, type: 3}
   m_PrefabInstance: {fileID: 724168034}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &208678766
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 208678760}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 71eaaaf89da0dbc4ba9132ad1321d913, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript1
---- !u!114 &208678772
+--- !u!114 &208678778
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -221,6 +209,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 71eaaaf89da0dbc4ba9132ad1321d913, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::movement_script
+  jumpSpeed: 0.1
 --- !u!1 &268443898
 GameObject:
   m_ObjectHideFlags: 0
@@ -318,25 +307,65 @@ Tilemap:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 268443898}
   m_Enabled: 1
-  m_Tiles: {}
+  m_Tiles:
+  - first: {x: -2, y: -1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 1
+      m_TileSpriteIndex: 1
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -1, y: -1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 1
+      m_TileSpriteIndex: 1
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 0, y: -1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 1
+      m_TileSpriteIndex: 1
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 1, y: -1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 1
+      m_TileSpriteIndex: 1
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   m_AnimatedTiles: {}
   m_TileAssetArray:
   - serializedVersion: 2
     m_RefCount: 0
     m_Data: {fileID: 0}
   - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 0}
+    m_RefCount: 4
+    m_Data: {fileID: 11400000, guid: f1e47debc80e2ad4fa6f8f5116f16e88, type: 2}
   m_TileSpriteArray:
   - serializedVersion: 2
     m_RefCount: 0
     m_Data: {fileID: 2231384849571869441, guid: 870c94cdb2d19a64abcc505938130d10, type: 3}
   - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 3338876152791977146, guid: 92bba86a4f9bedc43bbf6eabf76934de, type: 3}
+    m_RefCount: 4
+    m_Data: {fileID: 2231384849571869441, guid: c577629027170434e9f4000af2f7e28b, type: 3}
   m_TileMatrixArray:
   - serializedVersion: 2
-    m_RefCount: 0
+    m_RefCount: 4
     m_Data:
       e00: 1
       e01: 0
@@ -356,14 +385,14 @@ Tilemap:
       e33: 1
   m_TileColorArray:
   - serializedVersion: 2
-    m_RefCount: 0
+    m_RefCount: 4
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Origin: {x: -15, y: -6, z: 0}
   m_Size: {x: 27, y: 6, z: 1}
-  m_TileAnchor: {x: 0.5, y: 0.5, z: 0}
+  m_TileAnchor: {x: 0, y: 0.62, z: 0}
   m_TileOrientation: 0
   m_TileOrientationMatrix:
     e00: 1
@@ -697,12 +726,16 @@ PrefabInstance:
       value: player_spr
       objectReference: {fileID: 0}
     - target: {fileID: 4962888664641573276, guid: f8cd139187b4f3e459207ae0e4dafbf8, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.50000006
+      objectReference: {fileID: 0}
+    - target: {fileID: 4962888664641573276, guid: f8cd139187b4f3e459207ae0e4dafbf8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -3.24
+      value: -3.61
       objectReference: {fileID: 0}
     - target: {fileID: 4962888664641573276, guid: f8cd139187b4f3e459207ae0e4dafbf8, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.07
+      value: 0.084
       objectReference: {fileID: 0}
     - target: {fileID: 4962888664641573276, guid: f8cd139187b4f3e459207ae0e4dafbf8, type: 3}
       propertyPath: m_LocalPosition.z
@@ -746,15 +779,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8877542068309545914, guid: f8cd139187b4f3e459207ae0e4dafbf8, type: 3}
       propertyPath: m_Mass
-      value: 2.3353
+      value: 0.25
       objectReference: {fileID: 0}
     - target: {fileID: 8877542068309545914, guid: f8cd139187b4f3e459207ae0e4dafbf8, type: 3}
       propertyPath: m_UseAutoMass
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8877542068309545914, guid: f8cd139187b4f3e459207ae0e4dafbf8, type: 3}
       propertyPath: m_GravityScale
-      value: 0
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8877542068309545914, guid: f8cd139187b4f3e459207ae0e4dafbf8, type: 3}
+      propertyPath: m_CollisionDetection
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -762,10 +799,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 2968116250901762987, guid: f8cd139187b4f3e459207ae0e4dafbf8, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 208678766}
-    - targetCorrespondingSourceObject: {fileID: 2968116250901762987, guid: f8cd139187b4f3e459207ae0e4dafbf8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 208678772}
+      addedObject: {fileID: 208678778}
   m_SourcePrefab: {fileID: 100100000, guid: f8cd139187b4f3e459207ae0e4dafbf8, type: 3}
 --- !u!1 &1017261445
 GameObject:
@@ -945,7 +979,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 5, y: 5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 122793673}
@@ -1039,7 +1073,7 @@ Transform:
   m_GameObject: {fileID: 1549455148}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.031000137, y: 0.506001, z: 0.00020513899}
+  m_LocalPosition: {x: 0.089, y: 0.474, z: 0}
   m_LocalScale: {x: 0.100000024, y: 0.74999994, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1057,50 +1091,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6353afcb98dad034d895fe2e379abc5b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
---- !u!1 &2021393727
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2021393728}
-  - component: {fileID: 2021393729}
-  m_Layer: 0
-  m_Name: GameObject
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &2021393728
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2021393727}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.423, y: -0.008, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &2021393729
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2021393727}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f056866f92846ea4fbad986df9a96559, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::player_mover_scr
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -1109,6 +1099,5 @@ SceneRoots:
   - {fileID: 619394802}
   - {fileID: 1120715806}
   - {fileID: 1017261448}
-  - {fileID: 2021393728}
-  - {fileID: 495260819}
   - {fileID: 724168034}
+  - {fileID: 495260819}
