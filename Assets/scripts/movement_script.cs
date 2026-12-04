@@ -15,6 +15,7 @@ public class movement_script : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+       transform.rotation = Quaternion.Euler(0, 0, 0);
         Rigidbody2D rb = GetComponent<Rigidbody2D>();
     if (Input.GetKey(KeyCode.A)) rb.AddForce(Vector2.left);
     if (Input.GetKey(KeyCode.D)) rb.AddForce(Vector2.right);
@@ -25,7 +26,7 @@ public class movement_script : MonoBehaviour
         if(allowedtojump == true && jumptimer < 50){ 
             jumptimer++;
    rb.AddForce(Vector2.up * jumpSpeed, ForceMode2D.Impulse);
-  
+
 
         }
     }
